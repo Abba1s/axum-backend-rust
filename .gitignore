@@ -1,0 +1,44 @@
+# Rust build directory
+/target/
+
+# Cargo lock (keep for applications, ignore for libraries)
+# For backend app, you usually KEEP Cargo.lock
+# Uncomment next line only if this is a library
+# Cargo.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# JetBrains Rust plugin
+**/*.rs.bk
+
+# Test output / coverage
+coverage/
+*.profraw
+
+# SQLite databases (if used locally)
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+
+# Temporary files
+tmp/
